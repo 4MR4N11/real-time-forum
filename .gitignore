@@ -1,0 +1,14 @@
+# Database
+database/database.db
+
+# Go binaries
+*.exe
+main
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

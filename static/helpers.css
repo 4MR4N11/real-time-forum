@@ -1,0 +1,111 @@
+.full-width {
+  width: 100%;
+}
+
+.container {
+  width: min(95%, 1200px);
+  margin: 0 auto;
+  position: relative;
+}
+
+.info {
+  color: var(--neutral-700);
+  font-size: 14px;
+  border: 1px solid var(--neutral-300);
+  border-radius: 3px;
+  padding: 12px;
+  background-color: var(--neutral-200);
+}
+
+.text-center {
+  text-align: center;
+}
+/* error */
+.error {
+  color: var(--danger-500);
+  font-size: 14px;
+  border: 1px solid var(--danger-300);
+  border-radius: 3px;
+  padding: 12px;
+  background-color: var(--danger-200);
+}
+.success {
+  color: var(--green-700);
+  font-size: 14px;
+  border: 1px solid var(--green-300);
+  border-radius: 3px;
+  padding: 12px;
+  background-color: var(--green-200);
+}
+/* loader */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  gap: 12px;
+}
+.loader {
+  width: 50px;
+  height: 50px;
+  border: 5px solid var(--neutral-300);
+  border-top: 5px solid var(--primary-500);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.typing-indicator {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #333;
+  border-radius: 50%;
+  animation: typing 1.5s infinite ease-in-out;
+}
+
+.dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing {
+  0% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-5px);
+  }
+  100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+}
+.flex {
+  display: flex;
+  gap: 12px;
+}
+
